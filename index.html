@@ -74,12 +74,12 @@ body{background:var(--cream);font-family:'DM Sans',Arial,sans-serif;color:var(--
 @media(max-width:900px){.capabilities .cards{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.hero-grid{grid-template-columns:1fr 1fr;gap:15px}.hero-visual{height:300px}}
 @media(max-width:600px){.nav{height:68px}.brand{padding-left:43px}.brand:before{font-size:34px;top:-5px}.brand b{font-size:17px}.brand small{font-size:7px}.hero-grid{grid-template-columns:1fr;padding:30px 0 15px}.hero h1{font-size:42px}.hero-visual{height:230px;margin:0}.trustline-inner{display:grid;grid-template-columns:1fr 1fr;gap:10px}.capabilities .cards{grid-template-columns:repeat(2,1fr);gap:9px}.capabilities .card-photo{height:145px}.capabilities .card-info h3{font-size:13px}.steps{grid-template-columns:repeat(2,1fr)}.network-grid,.buyer-grid,.contact-grid{grid-template-columns:1fr}.network-photo{height:220px}.section{padding:35px 0}#project-gallery .cards{grid-template-columns:1fr 1fr}.buyer-photo{height:230px}.footer-top,.footer-bottom{flex-direction:column;gap:14px}}
 
-</style>
+.brand{padding:0;display:inline-flex;align-items:center}.brand:before{display:none}.brand-logo{width:205px;height:auto;max-height:58px;object-fit:contain}.footer .brand-logo{width:190px}@media(max-width:600px){.brand-logo{width:165px;max-height:48px}.footer .brand-logo{width:165px}}\n</style>
 </head>
 <body>
 <div class="announcement">US-based sourcing coordination · Independent manufacturing partners · Apparel & home textiles</div>
 <header class="header"><div class="container nav">
-<a class="brand" href="#home" aria-label="Fashionixa Klotho home"><b>Fashionixa Klotho</b><small>Sourcing · Manufacturing · Global Trade</small></a>
+<a class="brand" href="#home" aria-label="Fashionixa Klotho home"><img class="brand-logo" src="fashionixa-klotho-logo.svg" alt="Fashionixa Klotho logo"></a>
 <nav class="links" aria-label="Main navigation"><a href="#capabilities">Capabilities</a><a href="#buyers">Who we serve</a><a href="#process">Our process</a><a href="#network">Sourcing network</a><a href="#contact">Contact</a></nav>
 <a class="navcta" href="#contact">Start a project ↗</a><button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
 </div><nav class="container mobile" id="mobile" aria-label="Mobile navigation"><a href="#capabilities">Capabilities</a><a href="#buyers">Who we serve</a><a href="#process">Our process</a><a href="#network">Sourcing network</a><a href="#contact">Contact</a></nav></header>
@@ -143,7 +143,7 @@ body{background:var(--cream);font-family:'DM Sans',Arial,sans-serif;color:var(--
 <button class="btn" type="submit">Send project inquiry ↗</button><p class="form-note">Your inquiry is routed through our form-processing service to info@fashionixaklotho.com. You can email tech packs and reference files separately. Please do not submit confidential or payment information.</p>
 </form></div></section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-top"><a class="brand" href="#home"><b>FASHIONIXA</b><small>K L O T H O</small></a><p>Global Apparel & Home Textile Sourcing<br>Dallas–Fort Worth, Texas, USA</p></div><div class="footer-bottom"><span>© <span id="year"></span> Fashionixa Klotho. All rights reserved.</span><div class="footer-links"><a href="#capabilities">Capabilities</a><a href="#process">How we work</a><a href="#contact">Contact</a><a href="https://www.facebook.com/fashionixaklotho" target="_blank" rel="noopener">Facebook ↗</a></div></div></div></footer>
+<footer class="footer"><div class="container"><div class="footer-top"><a class="brand" href="#home" aria-label="Fashionixa Klotho home"><img class="brand-logo" src="fashionixa-klotho-logo.svg" alt="Fashionixa Klotho logo"></a><p>Global Apparel & Home Textile Sourcing<br>Dallas–Fort Worth, Texas, USA</p></div><div class="footer-bottom"><span>© <span id="year"></span> Fashionixa Klotho. All rights reserved.</span><div class="footer-links"><a href="#capabilities">Capabilities</a><a href="#process">How we work</a><a href="#contact">Contact</a><a href="https://www.facebook.com/fashionixaklotho" target="_blank" rel="noopener">Facebook ↗</a></div></div></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const menu=document.getElementById('menu'),mobile=document.getElementById('mobile');
